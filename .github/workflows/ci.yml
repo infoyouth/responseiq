@@ -12,6 +12,7 @@ on:
       - "tests/**"
       - "pyproject.toml"
       - "renovate.json"
+      - ".devcontainer/**"
       - ".github/workflows/**"
       - "action.yml"
       - "uv.lock"
